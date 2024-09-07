@@ -1,7 +1,7 @@
-- [Home](Home.md)
-- [About](About.md)
+- [Home](Home)
+- [About](About)
 - Stories
-  - [HELP.smc](HELP.smc.md)
-  - [Mar.v2.exe](Mar.v2.exe.md)
+  - [HELP.smc](HELP-smc)
+  - [Mar.v2.exe](Mar-v2-exe)
 - Authors
   - [Breakout-X](https://GitHub.com/Breakout-X/)
