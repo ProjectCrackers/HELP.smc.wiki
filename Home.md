@@ -73,7 +73,3 @@ Join our community to share your experiences, ask questions, and get support:
 - [GitHub](https://github.com/Breakout-X)
 - [Scratch](https://scratch.mit.edu/users/ELedlow)
 
----
-
-Super Mario World ©1990 of Nintendo.<br>
-HELP.smc is created by ELedlow Studios.
