@@ -4,4 +4,4 @@ This project is fan made and is not intended to be passed as an official Nintend
 ---
 
 Super Mario World ©1990 of Nintendo.<br>
-HELP.smc ©2024 of ELedlow Studios.
+HELP.smc is created by ELedlow Studios.
