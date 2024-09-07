@@ -1,13 +1,13 @@
 ## Welcome to the official HELP.smc Wiki
 
 ### LORE
-One day, a gamer named Sam stumbled upon Nintendo's `Super Mario World,` since his s friends had been telling him about how awesome this game was. So in excitement, he downloaded it, only to get tired of it for some time. 
+One day, a gamer named Sam stumbled upon Nintendo's `Super Mario World,` since his friends had been telling him about how awesome this game was. So in excitement, he downloaded it, only to get tired of it for some time. 
 
 Later, he found an application called `Mar.V2.exe`, which claimed it could "expand the game to reality". Sam, believing this strange claim decided to download it and run it. Nothing happened. He clicked it again. Nothing happened. He clicked it a last time and the app said "Cannot re-run `rexs rewrite "super-mario-world[!].smc"` on nonexistent file." although it was clearly there. Out of frustration, he turns off his computer and takes a break from gaming. 
 
-Some time passed, and he found an app called **Yosh's-Reign.smc** in place of Super Mario World. He initially thought "Oh, my parents must have gotten this for me", but then saw a notification saying "Rewrite complete. App is now linked to [`⠀⠀⠀⠀⠀⠀`]". Sam, intrigued by this ran the app and saw the title screen that used to read "Super Mario World (by Nintendo)" now reads "Yosh's Reign (by Yosh)". He was confused by this change, especially since all he saw was a Yoshi standing in the middle of the screen with a black belly, big pupils, and no boots. 
+Some time passed, and he found an app called **Yosh's-Reign.smc** in place of Super Mario World. He initially thought "Oh, my parents must have gotten this for me", but then saw a notification saying "Rewrite complete. App is now linked to [`⠀⠀⠀⠀⠀⠀`]". Sam, intrigued by this new message decides to run the app and saw the title screen that used to read "Super Mario World (by Nintendo)" now reads "Yosh's Reign (by Yosh)". He was confused by this change, especially since all he saw was a Yoshi standing in the middle of the screen with a black belly, big pupils, and no boots. 
 
-Sam, finally being glad something was different about the game presses the start button and everything turns red for a split second. Did he see blood, or was it just his eyes? For whatever reason, multiplayer was no longer an option and he was forced to play Mario... Or Mario with the name "Sam" in the top left. The load screen then read this:
+Sam, finally being glad something was different about the game presses the start button and everything turns red for a split second. Did he see blood, or was it just his eyes? For whatever reason, multiplayer was no longer an option and he was forced to play Mario, or Mario with the name "Sam" in the top left. The load screen then read this:
 ``` smwdialague
 Welcome!  This is 
 Dinosaur Land. In
@@ -33,7 +33,7 @@ Yosh, the Yoshi.
 
        -  Yosh 🐾
 ```
-Finally, he asks:
+Then this Yoshi asks:
 ``` smwdialague
 I have   an offer
 for   you    Sam.
