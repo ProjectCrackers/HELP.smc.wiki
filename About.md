@@ -9,8 +9,3 @@ The inspiration for **HELP.smc** came from several other Super Mario creepypasta
 
 ### Disclaimer
 **HELP.smc** is a fan-made project and is not associated with or endorsed by Nintendo. This project is created for entertainment purposes only and is not intended to be passed off as an official Nintendo product.
-
----
-
-Super Mario World ©1990 of Nintendo.<br>
-HELP.smc is created by ELedlow Studios.
