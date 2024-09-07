@@ -72,4 +72,3 @@ Please note that due to copyright laws, the original Super Mario World ROM is no
 Join our community to share your experiences, ask questions, and get support:
 - [GitHub](https://github.com/Breakout-X)
 - [Scratch](https://scratch.mit.edu/users/ELedlow)
-
