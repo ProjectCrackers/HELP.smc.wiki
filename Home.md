@@ -63,8 +63,8 @@ To play **HELP.smc**, you'll need:
 Please note that due to copyright laws, the original Super Mario World ROM is not included in this repository.
 
 ### Getting Started
-1. Download and install an SNES emulator.
-2. Obtain the **HELP.smc** ROM hack file.
+1. Download and install an SNES emulator (preferably SNES9X).
+2. Obtain the **HELP.smc** ROM hack file [here](https://ELedlow-Studios.GitHub.io/HELP.smc/).
 3. Load the ROM hack file into the emulator.
 4. Start playing and witness the horrors Sam saw.
 
@@ -72,3 +72,8 @@ Please note that due to copyright laws, the original Super Mario World ROM is no
 Join our community to share your experiences, ask questions, and get support:
 - [GitHub](https://github.com/Breakout-X)
 - [Scratch](https://scratch.mit.edu/users/ELedlow)
+
+---
+
+Super Mario World ©1990 of Nintendo.<br>
+HELP.smc is created by ELedlow Studios.
