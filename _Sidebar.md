@@ -1,4 +1,3 @@
-![HELP V9 Gameplay](https://github.com/user-attachments/assets/9706c689-a533-4828-bfd6-46a6ab5f07aa)
 - [Home](Home)
 - [About](About)
 - Stories
@@ -6,3 +5,5 @@
   - [Mar.v2.exe](https://ELedlow-Studios.GitHub.io/Mar.V2.exe)
 - Authors
   - [Breakout-X](https://GitHub.com/Breakout-X/)
+
+![SMAS](https://github.com/user-attachments/assets/827a43d0-c992-413d-9fa4-a1038cd67c1e)
