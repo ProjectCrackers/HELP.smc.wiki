@@ -3,6 +3,6 @@
 - [About](About)
 - Stories
   - [HELP.smc](https://ELedlow-Studios.GitHub.io/HELP.smc/)
-  - [Mar.v2.exe](https://ELedlow-Studios.GitHub.io/Super-ELedlow-Bros)
+  - [Mar.v2.exe](https://ELedlow-Studios.GitHub.io/Mar.V2.exe)
 - Authors
   - [Breakout-X](https://GitHub.com/Breakout-X/)
