@@ -1,4 +1,7 @@
 ### Introduction
+
+![Sam](https://github.com/user-attachments/assets/ad9990fc-08a8-4774-aa0e-83923bc13e43)
+
 **HELP.smc** is a fan-made ROM hack of the classic game `Super Mario World`. This project was created to provide a unique and thrilling experience for players who love both the original game and creepypasta stories.
 
 ### Inspiration
