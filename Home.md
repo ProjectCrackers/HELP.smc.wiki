@@ -1,5 +1,7 @@
 ## Welcome to the official HELP.smc Wiki
 
+![SAM smc on Scratch](https://github.com/user-attachments/assets/3fcf982d-2af6-4b55-885d-d82a68863d4a)
+
 ### LORE
 One day, a gamer named Sam stumbled upon Nintendo's `Super Mario World,` since his friends had been telling him about how awesome this game was. So in excitement, he downloaded it, only to get tired of it for some time. 
 
