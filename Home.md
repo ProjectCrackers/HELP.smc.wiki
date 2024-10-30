@@ -1,4 +1,5 @@
 ## Welcome to the official HELP.smc Wiki
+***⚠️ THIS LORE IS NO LONGER CANNON ⚠️***
 
 ![SAM smc on Scratch](https://github.com/user-attachments/assets/3fcf982d-2af6-4b55-885d-d82a68863d4a)
 
