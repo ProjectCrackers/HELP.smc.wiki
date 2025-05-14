@@ -51,19 +51,15 @@ Sam  being bored with the original game after playing it so many times finds thi
 
 - TO BE CONTINUED -
 
-
-### Features
-- **Unique Storyline**: Dive into a captivating narrative that sets **HELP.smc** apart from other ROM hacks.
-- **Custom Levels**: Explore new and challenging levels designed to test your skills.
-- **Mystery and Intrigue**: Experience unexpected twists and turns as you progress through the game.
-
 ### How to Play
 To play **HELP.smc**, you'll need:
 1. An emulator that can run .smc files, such as SNES9X.
 2. The **HELP.smc** ROM hack file.
 3. Some kind of Super Mario experience.
 
-Please note that due to copyright laws, the original Super Mario World ROM is not included in this repository.
+> Please note that due to copyright laws, the original Super Mario World ROM is no longer included in this repository.
+> This version of HELP.smc is no longer available but will likely be placed on Archive.org
+
 
 ### Getting Started
 1. Download and install an SNES emulator (preferably SNES9X).
@@ -71,7 +67,7 @@ Please note that due to copyright laws, the original Super Mario World ROM is no
 3. Load the ROM hack file into the emulator.
 4. Start playing and witness the horrors Sam saw.
 
-### Community and Support
-Join our community to share your experiences, ask questions, and get support:
+### Social 
+Want to ask questions, and get support? Go here:
 - [GitHub](https://github.com/Breakout-X)
 - [Scratch](https://scratch.mit.edu/users/ELedlow)
