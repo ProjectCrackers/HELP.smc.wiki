@@ -50,24 +50,3 @@ Accept?
 Sam  being bored with the original game after playing it so many times finds this potential new choice unsettling. However, since it was something new, he accepts the offer. The game then was renamed to **HELP.smc**, and Sam's adventure has just begun.
 
 - TO BE CONTINUED -
-
-### How to Play
-To play **HELP.smc**, you'll need:
-1. An emulator that can run .smc files, such as SNES9X.
-2. The **HELP.smc** ROM hack file.
-3. Some kind of Super Mario experience.
-
-> Please note that due to copyright laws, the original Super Mario World ROM is no longer included in this repository.
-> This version of HELP.smc is no longer available but will likely be placed on Archive.org
-
-
-### Getting Started
-1. Download and install an SNES emulator (preferably SNES9X).
-2. Obtain the **HELP.smc** ROM hack file [here](https://ELedlow-Studios.GitHub.io/HELP.smc/).
-3. Load the ROM hack file into the emulator.
-4. Start playing and witness the horrors Sam saw.
-
-### Social 
-Want to ask questions, and get support? Go here:
-- [GitHub](https://github.com/Breakout-X)
-- [Scratch](https://scratch.mit.edu/users/ELedlow)
