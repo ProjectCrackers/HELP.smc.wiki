@@ -3,4 +3,4 @@
 
 This story is being reimagined at the moment, therefore it's currently no longer available.
 
-If you want to read about Sam's original incarnation, you can read it [here](https://github.com/ELedlow-Studios/HELP.smc/wiki/SAM.smc-(Original))
+If you want to read about Sam's original incarnation, you can read it [here](SAM.smc-(Original))
